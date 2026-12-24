@@ -56,7 +56,7 @@ Newest first.
 
 ## 1.9.0 (December 23, 2026)
 - **New hero: Reverie**, with the Ember Claw.
-- Two new skills for Sukotii to earn: Ink Dragon and Still Water.
+- Two new skills for Sukotii: Ink Dragon and Still Water.
 - A new look for the skills page.
 
 ## 1.8.3 (December 23, 2026)
