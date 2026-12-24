@@ -1,0 +1,92 @@
+name: Bug report
+description: Something in BLACKVANE is broken
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping.
+
+        - One bug per report, please.
+        - Up to two reports a day per person.
+        - We read reports in batches and can't promise a reply.
+        - This page is public. Please don't add personal data.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Windows computer
+        - Mac
+        - Linux computer
+        - iPhone or iPad
+        - Android phone or tablet
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - Opera
+        - Samsung Internet
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: hero
+    attributes:
+      label: Hero
+      options:
+        - Korivash
+        - Vesper
+        - Blackrose
+        - Sukotii
+        - Reverie
+        - Any hero, or not in a fight
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Boss or mode
+      options:
+        - Fathom
+        - The Drowned Bell
+        - The Twin Stags
+        - The Lantern Moth
+        - The Drowned King
+        - Xuya
+        - Gauntlet
+        - 50 Waves
+        - Together
+        - Duel
+        - Menus or loading
+    validations:
+      required: true
+  - type: input
+    id: happened
+    attributes:
+      label: What happened
+      description: One or two short sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: again
+    attributes:
+      label: How to make it happen again
+      description: The steps, as short as you can.
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Before you send
+      options:
+        - label: This is one bug, and there is no personal data in it.
+          required: true
