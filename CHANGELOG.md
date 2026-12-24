@@ -3,7 +3,7 @@
 Newest first.
 
 ## 1.15.0 (December 24, 2026)
-- **Xuya is here**, the sixth and last boss, on top of the tower.
+- **Xuya is here**, the sixth boss, on top of the tower.
 - The Gauntlet now ends with Xuya.
 - In Together, fallen heroes get back up at every new boss phase.
 - Heroes keep their feet on the floor better when they run, circle and step back.
