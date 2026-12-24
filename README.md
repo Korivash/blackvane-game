@@ -59,7 +59,7 @@ With other weapons, two heroes become somebody else.
 ### 1. Fathom
 The dragon under the ice. It bursts out, fights you face to face, then takes to the storm.
 
-![Korivash and Blackrose face Fathom](pictures/boss-fathom.jpg)
+![Korivash strikes at Fathom](pictures/boss-fathom.jpg)
 
 ### 2. The Drowned Bell
 It floats over a sunken chapel and rings itself. A gold toll can be sent right back.
@@ -69,7 +69,7 @@ It floats over a sunken chapel and rings itself. A gold toll can be sent right b
 ### 3. The Twin Stags
 A white one and a dark one, tied together by a chain of light.
 
-![The Twin Stags and their chain of light](pictures/boss-twin-stags.jpg)
+![The Twin Stags and their chain of light in a frozen forest](pictures/boss-twin-stags.jpg)
 
 ### 4. The Lantern Moth
 It carries a dead king's lantern. Strike a dead candle and it comes to the flame.
