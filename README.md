@@ -1,6 +1,6 @@
 # BLACKVANE
 
-**A fast boss fighting game on a frozen lake that keeps breaking.**
+**A fast action game for your browser. Giant bosses, on ground that breaks under you.**
 
 ![The five heroes of BLACKVANE on the frozen lake: Sukotii, Vesper, Blackrose, Korivash and Reverie](pictures/blackvane-heroes.jpg)
 
@@ -12,11 +12,13 @@ This is the game's showcase page: pictures, news for players and bug reports. Th
 
 ## What is it?
 
-Five heroes. Six bosses. Fifty waves.
+Five heroes. Six bosses. Fifty waves. Alone, with friends, or against each other.
 
 Read the enemy's body, not the floor. **Gold** can be parried. **Red** must be dodged. And watch your feet: dark ice is thin, pale ice is thick, and broken ice turns to open water.
 
 It runs in the browser on a computer or a phone, and you can use a controller. There is nothing to install.
+
+**What comes next:** a city, dungeons and new armor are being built. News is in the [changelog](CHANGELOG.md) and on [Discord](https://discord.gg/YxFRuEPSxZ).
 
 ## The heroes
 
@@ -90,10 +92,10 @@ The king's sworn blade, waiting on top of the tower. He wears Korivash's face. H
 
 | Mode | What you do |
 |---|---|
-| **Boss fights** | Take on the six bosses one by one |
-| **Gauntlet** | All six in a row, and the ground changes under you |
+| **The Road** | Start here. All six bosses in one run, with short scenes on the way, and the ground changes under you |
+| **Bosses** | Take on the six bosses one by one |
 | **50 Waves** | Fifty waves with bosses along the way, on two maps. Alone or with a team |
-| **Together** | Two to four heroes online. If seats are empty, teammates played by the game can fill in |
+| **Together** | Two to four heroes online, against one boss or all six in a row, the Gauntlet. If seats are empty, teammates played by the game can fill in |
 | **Duel** | One against one online, with a friend or a random match, or against a practice opponent |
 
 **How hard?** All bosses have Easy and Normal. The last four also have Hard. 50 Waves has Easy, Normal and Hard. Playing Together, bosses go from Normal to Hard to **Extreme**, where you really need each other.
@@ -110,7 +112,7 @@ The king's sworn blade, waiting on top of the tower. He wears Korivash's face. H
 
 ## Ultimates
 
-Fill the gauge by fighting well. Then let it all go.
+Fill the gauge by fighting well. Then let it all go. Each weapon has its own.
 
 | | |
 |---|---|
@@ -164,4 +166,4 @@ Please don't put personal data in a report.
 
 ## Rights
 
-All rights reserved. Pictures, names and characters belong to Blackvane Studio. Sharing pictures with credit is welcome. See [LICENSE](LICENSE).
+A game by Korivash and KittyVenom, **Blackvane Studio**. All rights reserved. Pictures, names and characters belong to Blackvane Studio. Sharing pictures with credit is welcome. See [LICENSE](LICENSE).
