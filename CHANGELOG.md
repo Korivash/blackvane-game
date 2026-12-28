@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 1.43.1 (December 28, 2026)
+**Blade Storm, forged anew**
+
+Korivash's first ultimate has a completely new look. The damage and the timing are the same.
+
+**Korivash**
+- **Blade Storm:** the sky tears open and a whole field of swords rains down, until the last great blade ends it.
+- The camera keeps you and the boss in the picture, however far away you cast it.
+- The same new look with friends and in duels.
+
+**Better and fixed**
+- Bigger, clearer text in the city and on the Road.
+
 ## 1.43.0 (December 28, 2026)
 **Two new heroes and six dungeons**
 
