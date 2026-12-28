@@ -2,6 +2,36 @@
 
 Newest first.
 
+## 1.43.0 (December 28, 2026)
+**Two new heroes and six dungeons**
+
+This is the biggest update of BLACKVANE so far. Come in, the city is waiting for you.
+
+**New heroes**
+- **Sable, the Skylancer** fights from the air with a dragon lance.
+- **Astra** writes with light. Play her as a fighter or as a healer who can bring a fallen friend back at once.
+
+**Dungeons**
+- **Six dungeons**, alone or with friends, each with its own places, mini bosses and a big boss at the end.
+- All of them have a new look: night forests, burning curtains, an old sawmill.
+- Second chances: Easy has no limit, Normal gives three, Hard gives one. Then the run is over.
+
+**The city**
+- Lastlight is a big city now, by night, and you meet other players there.
+- Your own house, with doors that swing open when you walk in.
+- The city appears much faster.
+
+**Fighting together**
+- Fourteen pairs of heroes have an ultimate of their own together.
+- A new team list shows at a glance who needs help.
+- Gravemoon and Sweetbriar: finish a dungeon on Hard with Blackrose or Kitty and earn their own armor, piece by piece.
+
+**Better and fixed**
+- Your name in the game is your name in our Discord.
+- Dodges go where you steer them.
+- Dungeons load faster, also with friends.
+- The red edge of low health is back in every fight.
+
 ## 1.42.2 (December 27, 2026)
 - **Your progress is saved with your Discord login.** Clear your browser or play on another PC, and everything is back. You can delete your save in Settings at any time.
 - The boss of the week pays Embers like every other boss.
