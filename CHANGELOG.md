@@ -2,6 +2,65 @@
 
 Newest first.
 
+## 1.42.2 (December 27, 2026)
+- **Your progress is saved with your Discord login.** Clear your browser or play on another PC, and everything is back. You can delete your save in Settings at any time.
+- The boss of the week pays Embers like every other boss.
+- The first hour is clearer for new players.
+- Twin Stags: the heavy breathing that warns you no longer hides under the storm horn.
+
+## 1.42.1 (December 26, 2026)
+- Smoother: sounds and warning signs are loaded before the fight begins.
+- A warning and its hit end in the same spot.
+- You can't hang in the air by dodging over and over anymore.
+- With friends: a team ultimate hits everybody it should, and a tornado already on its way can't hurt somebody who is just coming back.
+- Eleven repairs to how the heroes move.
+
+## 1.42.0 (December 26, 2026)
+- **You log in with Discord now.** Everybody in our Discord can play.
+- **Your hero can jump.** Space jumps, Space again in the air warps. Heroes pull themselves up on ledges.
+- **The first dungeon, the Way to Fathom:** three places full of enemies, then straight into the boss.
+- **Tornadoes** walk through the arena during a boss fight.
+- New controls: right click parries, Shift dodges. Keys can be changed in Settings.
+- Boss of the week, a tidier home screen, and wilder arenas for the last two bosses.
+
+## 1.41.0 (December 26, 2026)
+- **Every boss has one great moment** in the second phase. Watch where it is safe to stand.
+- 50 Waves: the sky and the floor change with every chapter.
+- Duels: both players pick a place and the match decides. Items no longer help in a duel.
+- Normal is kinder when you play alone.
+- After a lost fight the game tells you what hit you and what helps.
+
+## 1.32 to 1.33 (December 25, 2026)
+- **Vesper has his own endings**, a different one for each boss.
+- Fights start sooner, and there are fewer short stops during a fight.
+
+## 1.31.0 (December 25, 2026)
+- **Every boss falls with an ending of its own.** Sukotii has six of his own.
+- New skills to choose: Hold Together and Fold the Page for Reverie, Catch! for Blackrose.
+- A fresh, fair start for the leaderboards. You decide if your runs are sent.
+
+## 1.28.0 (December 25, 2026)
+- **New light in every arena**, with softer shadows and more depth.
+- Every hero arrives with a sound of their own.
+
+## 1.24 to 1.27 (December 25, 2026)
+- **One Road:** the Road and the Gauntlet are one mode now. Beat a boss, and you can fight it again any time.
+- The last blow of a fight is a scene of its own. Any key skips it.
+- All heroes run like people, each in their own way.
+- Lost your first fights? You can try the boss on Easy right from there.
+
+## 1.18 to 1.23 (December 25, 2026)
+- **Armor for all five heroes**, earned with levels. Outfits never make you stronger.
+- **The shop:** beaten bosses pay Embers, and Embers buy supplies for your next run.
+- Greatsword and Petal Blade hit a little harder.
+- Two dozen fixes in the boss fights.
+
+## 1.16 to 1.17 (December 24, 2026)
+- **The Road:** meet all six bosses in order, with short scenes between the fights.
+- **Hero levels** from 1 to 30, with colors and titles to earn.
+- **Extreme**, a weekly fight and leaderboards.
+- New faces for Korivash and Blackrose, and a frozen forest for the Twin Stags.
+
 ## 1.15.0 (December 24, 2026)
 - **Xuya is here**, the sixth boss, on top of the tower.
 - The Gauntlet now ends with Xuya.

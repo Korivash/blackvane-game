@@ -16,9 +16,15 @@ Five heroes. Six bosses. Fifty waves. Alone, with friends, or against each other
 
 Read the enemy's body, not the floor. **Gold** can be parried. **Red** must be dodged. And watch your feet: dark ice is thin, pale ice is thick, and broken ice turns to open water.
 
-It runs in the browser on a computer or a phone, and you can use a controller. There is nothing to install.
+It runs in the browser, and you can use a controller. There is nothing to install. To play, join our [Discord](https://discord.gg/YxFRuEPSxZ) and log in with it.
 
-**What comes next:** a city, dungeons and new armor are being built. News is in the [changelog](CHANGELOG.md) and on [Discord](https://discord.gg/YxFRuEPSxZ).
+BLACKVANE is a **beta test** and is updated all the time.
+
+**What comes next:** a city to walk around in, more dungeons, new armor and two new heroes: Astra, who protects her friends with a spellbook, and Sable, who fights from the air with a dragon's lance. News is in the [changelog](CHANGELOG.md) and on [Discord](https://discord.gg/YxFRuEPSxZ).
+
+![A snowy street of the coming city at night, with warm windows](pictures/coming-city.jpg)
+
+![Astra with her spellbook and Sable with her lance](pictures/coming-heroes.jpg)
 
 ## The heroes
 
