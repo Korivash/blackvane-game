@@ -2,6 +2,24 @@
 
 Newest first.
 
+## 1.44.3 (December 29, 2026)
+**Straight into the story, and made for phones**
+
+BLACKVANE fits in your hand now. Open the same link on your phone and play, no login needed. If it was open during this update, refresh the page once.
+
+**Find your way**
+- The arch to Story Mode now stands right in front of you when you arrive in Lastlight.
+- All four portals stand around the great fire again: Story, Road, Waves and Duels.
+- The first part of the story is open to everybody from the start.
+
+**Phones and tablets**
+- The city map is bigger, upright and sideways.
+- Group invites have real buttons, and chat lines no longer cover them.
+- Every emote can be reached, and the wheel has a Cancel button.
+- Every choice on the page for playing with friends can be reached now.
+- The chat box stays above the keyboard.
+- Songs need less memory, so the game runs steadier.
+
 ## 1.44.2 (December 29, 2026)
 **Just play: no login needed**
 
