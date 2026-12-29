@@ -2,6 +2,18 @@
 
 Newest first.
 
+## 1.44.4 (December 29, 2026)
+**Lastlight on your phone, tidied up**
+
+The city screen on phones and tablets is new: 4 to 6 buttons in place of 17. If the game was open during this update, refresh the page once.
+
+**The city on a phone**
+- One big button does what is in front of you: enter a shop, train, sit down, invite somebody.
+- Everything else is in one sorted menu: Play, You, City and Game.
+- The fight buttons come back when you train or fight, in the same places as before.
+- Shops, the smithy and the leaderboards open when you tap, not when you walk by.
+- A dot on the menu shows that somebody wrote in the chat.
+
 ## 1.44.3 (December 29, 2026)
 **Straight into the story, and made for phones**
 
