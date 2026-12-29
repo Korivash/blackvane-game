@@ -12,11 +12,11 @@ This is the game's showcase page: pictures, news for players and bug reports. Th
 
 ## What is it?
 
-Five heroes. Six bosses. Fifty waves. Alone, with friends, or against each other.
+Seven heroes. Six bosses. Fifty waves. Alone, with friends, or against each other.
 
 Read the enemy's body, not the floor. **Gold** can be parried. **Red** must be dodged. And watch your feet: dark ice is thin, pale ice is thick, and broken ice turns to open water.
 
-It runs in the browser, and you can use a controller. There is nothing to install. To play, join our [Discord](https://discord.gg/YxFRuEPSxZ) and log in with it.
+It runs in the browser, and you can use a controller. There is nothing to install. Click the link and play, no login needed. If you like, log in with Discord to play under your own name and keep your progress on every device.
 
 BLACKVANE is a **beta test** and is updated all the time.
 
