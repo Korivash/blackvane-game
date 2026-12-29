@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 1.44.2 (December 29, 2026)
+**Just play: no login needed**
+
+BLACKVANE opens for everybody now. Click the link and you are in the game. If it was open during this update, refresh the page once.
+
+**New**
+- **No login needed.** Every hero, boss, dungeon and mode is there for everybody, online play too.
+- **Log in with Discord if you like:** it gives you your own name and your progress on every device. What you earned as a guest comes along. You find it in Settings.
+- Our Discord has a link on the home screen.
+
 ## 1.44.0 (December 29, 2026)
 **Every hall and every road, made new**
 
