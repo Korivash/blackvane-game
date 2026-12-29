@@ -2,6 +2,29 @@
 
 Newest first.
 
+## 1.44.0 (December 29, 2026)
+**Every hall and every road, made new**
+
+All six arenas and all six roads to the bosses have been built again, with far more detail. If the game was open during this update, refresh the page once.
+
+**Places**
+- **All six arenas** have a new look: the Bell's cathedral, the King's drowned hall, the Moth's burning tent, the Stags' forest, the frozen lake and Xuya's tower among giant swords.
+- **All six roads** that lead there are new too, with more to see on the way.
+- Everything looks much better on Low as well.
+
+**Fights**
+- **The Twin Stags** call a herd of drowned ghosts across the lake. Watch the calm water, it shows the safe way.
+- Hits and skills are easier to read.
+- Small Xuya stands out better against the dark floor.
+
+**The city**
+- Thousands of new details by lantern light.
+- Your house has a mirror and stands for your armor.
+
+**Better and fixed**
+- If your connection drops in a team dungeon, you find your way back more reliably.
+- Your progress and your rewards are saved more safely.
+
 ## 1.43.1 (December 28, 2026)
 **Blade Storm, forged anew**
 
