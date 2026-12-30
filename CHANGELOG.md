@@ -2,6 +2,26 @@
 
 Newest first.
 
+## 1.45.0 (December 29, 2026)
+**Pick your hero and go, with 500 Embers for everybody**
+
+The game opens in the menu again: see every mode, choose a hero and start the first dungeon with one button. If the game was open during this update, refresh the page once.
+
+**A quicker start**
+- New here? One big button takes you straight into the first dungeon of Story Mode.
+- Every mode shows whether it is open, and what you have to beat to open it.
+- Everything you already played stays open.
+- Lastlight stands right under Story Mode in the menu. You walk in with the hero you picked, and Quit to title brings you back.
+- New players arrive in front of the Story Mode portal. The other portals are dark and say what opens them.
+- The Road opens once you have won the first dungeon or beaten any boss.
+
+**500 Embers**
+- Every player gets 500 Embers once, new or old. Spend them in the shop on draughts, a flask or dyes.
+
+**Fixed**
+- On narrow phones a press on Lastlight could miss.
+- The text on a chosen menu button is easy to read now.
+
 ## 1.44.4 (December 29, 2026)
 **Lastlight on your phone, tidied up**
 
