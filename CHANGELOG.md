@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 1.45.2 (December 30, 2026)
+**The menu fits small phone windows**
+
+A small repair for everybody who opens the game from a link inside another app.
+
+**Phones**
+- In a short window the menu fits: nothing lies on top of anything else, and you see your hero.
+- The line about your 500 Embers no longer covers With friends.
+- During a scene you can skip, the fight buttons are gone and the picture is yours.
+
 ## 1.45.1 (December 30, 2026)
 **Fixes for phones and slow connections**
 
