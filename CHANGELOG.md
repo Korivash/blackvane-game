@@ -2,6 +2,25 @@
 
 Newest first.
 
+## 1.45.1 (December 30, 2026)
+**Fixes for phones and slow connections**
+
+A small update with repairs. If the game was open during it, refresh the page once.
+
+**Loading**
+- A slow connection no longer stops the game from loading. It only gives up when nothing arrives at all.
+- Back on a loading page takes you out right away while files are still on their way.
+- If a hero does not load in Lastlight, the game says so and offers Try again.
+
+**Phones**
+- Held upright, a champion's health bar has its own row and no longer covers yours.
+- The words on the touch buttons are larger and stay inside their buttons.
+- The signs on the city map stand further apart, so you hit the one you want.
+- Rank pictures need much less memory.
+
+**Shop**
+- After you buy something, the shop stays where you were.
+
 ## 1.45.0 (December 29, 2026)
 **Pick your hero and go, with 500 Embers for everybody**
 
