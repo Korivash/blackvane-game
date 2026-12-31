@@ -2,6 +2,43 @@
 
 Newest first.
 
+## 1.46.0 (December 31, 2026)
+**All six dungeons rebuilt, and Lastlight is awake**
+
+The biggest update so far. Every room of Story Mode is new: rooms break, move and change while you fight. If the game was open during this update, refresh the page once.
+
+**Story Mode**
+- All six dungeons have new rooms, each with something that happens in the middle of the fight.
+- Way to Fathom: the ice breaks behind your boat, a wave rolls through the Spillway, the great bell falls through the floor.
+- Way to the Bell: lightning tears the top off the Singing Tower.
+- Way to the Twin Stags: the great saw cuts its own mill open, and a broken fir becomes your bridge.
+- Way to the Moth: kilns blow their doors off, silk burns, and a burnt orchard blooms.
+- Way to the King: a golden ceiling pours down, and the Hall of Sleep shows you how near the king is to waking.
+- Way to Xuya: a ride to the top through storm, sails and torn clouds.
+- No more ropes around a fight. You and the enemies move freely through the whole room, in every dungeon.
+- The Drowned King speaks to you on the way and tells you how many enemies are left.
+
+**A gentle first run**
+- The first time you play a dungeon there are no elites, at most three enemies come at you at once, and you find a potion when you have none left.
+- After that win the dungeon returns at full strength and pays half as many Embers more.
+- A page after each win shows what you opened and what you got.
+- With attack warnings set to Off, the room or the boss itself shows you what is coming.
+- On Easy a small golden light shows you the way through the dungeons.
+
+**Lastlight**
+- Wanderers visit the city: heroes played by the computer, with a sign under their name. They wave, say hi, meet each other and leave through the portals.
+
+**Heroes**
+- Astra has a new look in ivory, gold and blue glass for every skill and both ultimates, and new sounds.
+- Astra as healer: every basic hit heals the whole team.
+- Korivash: Crescent is now five blue blades that fly out and come back.
+- Sable speaks.
+- The opening shot of an ultimate keeps the face of your hero in view.
+
+**Settings**
+- New frame rate setting: 60, 120 or no limit. It starts at 60, which keeps your computer cooler.
+- The camera is calmer in fights and turns toward danger more gently. You can switch this off with Camera assist.
+
 ## 1.45.2 (December 30, 2026)
 **The menu fits small phone windows**
 
