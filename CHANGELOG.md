@@ -2,6 +2,16 @@
 
 Newest first.
 
+## 1.46.1 (December 31, 2026)
+**Split up and the fight comes with you**
+
+A repair for teams in Story Mode. If the game was open during this update, refresh the page once.
+
+**Fixed**
+- When a team split up in a dungeon, some fights slowed down or stood still, and one hero waited alone. Now the next enemies come to whoever has waited longest.
+- Enemies no longer hold on to a hero who has left the game. They pick somebody else right away.
+- Playing alone stays exactly as it was. For teams of four on Hard, expect a little more trouble, because nobody is left out any more.
+
 ## 1.46.0 (December 31, 2026)
 **All six dungeons rebuilt, and Lastlight is awake**
 
