@@ -2,6 +2,20 @@
 
 Newest first.
 
+## 1.46.2 (December 31, 2026)
+**Safer footing in the dungeons**
+
+Repairs for Story Mode. If the game was open during this update, refresh the page once.
+
+**Fixed**
+- After a revive on a moving platform or a falling shutter you no longer fall again and again.
+- Coming back after a lost connection never leaves you behind a door that froze shut.
+- A team of four no longer starts inside a statue or the wrecked sled after a checkpoint.
+- Healing on a balcony now appears on the balcony, not on the floor below.
+- The entrance of a room no longer tells you that you missed a fight.
+- The light at the exit of a room no longer follows you into the next one.
+- The Split Choir answers only the hero it called. If that player leaves the game, nobody else takes the hit.
+
 ## 1.46.1 (December 31, 2026)
 **Split up and the fight comes with you**
 
