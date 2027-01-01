@@ -2,6 +2,30 @@
 
 Newest first.
 
+## 1.47.0 (January 1, 2027)
+**Boss chests, and your house gets furniture**
+
+Beat a boss and a chest of its own waits for you. If the game was open during this update, refresh the page once.
+
+**Boss chests**
+- Each of the six bosses leaves its own chest after the finisher.
+- Inside: furniture, dyes, weapon glows, trophies and keepsakes. Looks only, never power.
+- In a team everyone opens their own chest.
+- You keep your reward even if you skip the opening.
+
+**Your house**
+- 30 pieces of furniture to collect, and 13 places to put them.
+- Open Furniture in your house to move a piece or clear a spot.
+
+**Dungeons**
+- Lost in a room? What needs your blade now glows by itself, and a short line tells you what to do the first time.
+- Loops, lamps, pots, cracked walls: if it glows warm, slash it.
+- The music calms down while you look for the way.
+
+**Looks**
+- Dodge with the Storm Glaives and a ghost of you stays behind for a moment. A perfect dodge leaves a second one.
+- Rain shines on the stones of the Street of Lamps.
+
 ## 1.46.2 (December 31, 2026)
 **Safer footing in the dungeons**
 
